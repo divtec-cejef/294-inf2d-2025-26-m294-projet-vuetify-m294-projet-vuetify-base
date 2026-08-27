@@ -295,4 +295,5 @@
       currentAlbumIndex.value--
     }
   }
+  // COUCOU
 </script>
